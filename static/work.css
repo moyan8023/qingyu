@@ -1,0 +1,46 @@
+.live .work{min-width:0}
+.workTop,.sendWhere,.jobTools,.uploadRow,.sendButtons,.workNote,.jobLine,.jobTime,.jobName{display:flex;align-items:center;gap:12px}
+.workTop,.sendWhere{justify-content:space-between}
+.workTop{padding:22px var(--row)}
+.workTop em{font-size:14px;font-style:normal;color:var(--muted)}
+.workTop small,.jobLine small,.uploadRow small{display:block;margin-top:5px;font-size:12px;color:var(--muted)}
+.jobLine{display:grid;grid-template-columns:minmax(154px,1.3fr) minmax(102px,.76fr) minmax(138px,1fr) 201px;padding:16px var(--row);border-top:1px solid var(--line);font-size:14px}
+.jobHead{font-size:13px;color:var(--muted);background:#f9fbfe}
+.jobName,.jobTime{justify-content:flex-start;text-align:left;min-width:0}
+.jobTime .ic{color:var(--muted)}
+.jobName span,.jobTime span,.uploadRow>div{min-width:0;overflow-wrap:anywhere}
+.jobName strong,.uploadRow strong{display:block;font-size:14px;white-space:normal;word-break:break-word;line-height:1.45}
+.jobTools{gap:9px;justify-content:flex-end}
+.jobTools .tool{width:30px;height:32px}
+.jobToggle{background:#c6d0dd;border-radius:99px;width:34px;height:20px;padding:3px;display:block}
+.jobToggle i{width:14px;height:14px;border-radius:50%;display:block;background:white;box-shadow:0 2px 4px #0001}
+.jobToggle.enabled{background:#3574f5}.jobToggle.enabled i{margin-left:auto}
+.runJob{display:flex;align-items:center;gap:4px;font-size:13px;color:#3068df;background:#ebf2ff;border-radius:10px;padding:8px 10px;white-space:nowrap}
+.runJob:disabled{color:#97a3b4;background:#f4f6f9;cursor:default}
+.jobLog{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 Consolas,monospace;color:#d8e9ff;background:#172a42;padding:16px;border-radius:13px;max-height:30vh;overflow:auto}
+.jobCode summary{cursor:pointer;color:var(--accent)}#upcoming{margin-top:18px;display:grid;gap:4px}
+.workNote{font-size:13px;align-items:flex-start;line-height:1.8;color:#637996;margin:16px 2px;overflow-wrap:anywhere}
+.workNote .ic{margin-top:3px;flex:none}
+.sendHero{text-align:center;padding:32px 16px;border-radius:15px;border:1.5px dashed #bbd2fb;background:linear-gradient(120deg,#f3f8ff,#effaff)}
+.sendHero>.symbol{width:62px;height:62px;border-radius:20px;margin:0 auto 15px;display:grid;place-items:center;background:white;color:#3574f5;box-shadow:0 5px 18px #204b9114}
+.sendHero>.symbol svg{width:31px;height:31px}
+.sendHero h2{font-size:22px}.sendHero p{color:#6b80a0;font-size:14px;margin:8px 0 22px}
+.sendButtons{justify-content:center;flex-wrap:wrap}.sendWhere{font-size:13px;color:#667d9a;flex-wrap:wrap;padding-top:18px}
+.sendWhere button{font-weight:550;color:#3567b5;font-size:13px;overflow-wrap:anywhere}
+.sendCard,.queueCard{margin-bottom:18px}
+.uploadRow{padding:14px var(--row);border-top:1px solid var(--line);gap:14px}.uploadRow>div{flex:1}.uploadRow .track{margin:7px 0}
+.uploadRow a{color:#3574f5;flex:none}.queueCard>small{display:block;margin:0 var(--row) 14px;color:#6b80a0}
+#floatingUpload{position:fixed;z-index:4;bottom:26px;right:26px;box-shadow:0 8px 24px #28539e29;border-radius:14px}
+@media(max-width:1000px){.jobLine{grid-template-columns:minmax(140px,1.2fr) 92px minmax(110px,.9fr) 185px;gap:7px}.jobTools{gap:6px}}
+@media(max-width:800px){
+ .live nav.foot button{width:16.666%;min-width:0;flex:1 1 0;padding:4px 0;gap:5px}
+ #floatingUpload{bottom:calc(88px + env(safe-area-inset-bottom));right:12px}
+ .jobHead{display:none}.jobLine:not(.jobHead){grid-template-columns:1fr auto;gap:16px 9px;padding:17px}
+ .jobLine>div:nth-child(2){text-align:right}.jobLine small{font-size:11px}
+ .jobTools{gap:4px}.jobTools .tool{width:26px}.runJob{padding:8px 6px;font-size:12px}
+ .workTop{padding:16px}.workTop h2{font-size:16px}.workTop .primary,.sendButtons button{font-size:13px;padding:10px 13px;white-space:nowrap}
+ .sendHero{padding:24px 6px}.sendHero h2{font-size:19px}.sendHero p{font-size:12px;line-height:1.8;margin:8px 5px 17px}
+ .sendButtons{gap:7px}.sendWhere{font-size:12px;gap:9px}.workNote{font-size:12px}
+ .uploadRow{gap:8px;padding:13px}.live .toolbar .seg button{font-size:12px;padding-inline:6px}
+}
+@media(max-width:380px){.jobLine:not(.jobHead){padding:14px 10px}.jobName{gap:6px}.jobTime{font-size:12px}.jobTime .ic{display:none}.jobTools{gap:3px}.jobTools .ic{width:14px}.sendButtons button{padding:8px}.workTop small{font-size:11px}.workTop{padding:14px 10px}.jobLine .symbol{width:30px;height:30px}}
